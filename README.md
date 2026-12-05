@@ -21,9 +21,9 @@
 ## [INSiDER - Dentro la Tecnologia](https://www.dentrolatecnologia.it)
 ### Latest episodes
 <!-- INSIDER:START -->
+- [Dietro ogni smartphone c&#39;è una miniera](https://www.dentrolatecnologia.it/S8E49)
 - [Shakers: dove finisce il tempo che fa risparmiare l’IA?](https://www.dentrolatecnologia.it/S8E48)
 - [A che punto è il Decennio Digitale europeo?](https://www.dentrolatecnologia.it/S8E47)
 - [Perchè l’IA non sa ottimizzare i videogiochi?](https://www.dentrolatecnologia.it/S8E46)
 - [Aardman: tecnologia e stop motion, un fotogramma alla volta](https://www.dentrolatecnologia.it/S8E45)
-- [Dainese: l’airbag in moto potrà diffondersi come il casco?](https://www.dentrolatecnologia.it/S8E44)
 <!-- INSIDER:END -->
